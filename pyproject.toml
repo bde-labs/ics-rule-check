@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ics-rule-check"
+version = "0.1.0"
+description = "Check iCalendar recurrence rules for common syntax errors."
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+keywords = ['icalendar', 'calendar', 'validation', 'recurrence']
+classifiers = ["Programming Language :: Python :: 3", "Operating System :: OS Independent", "Topic :: Software Development :: Quality Assurance"]
+dependencies = []
+
+[project.scripts]
+ics-rule-check = "ics_rule_check.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/bde-labs/ics-rule-check"
+Repository = "https://github.com/bde-labs/ics-rule-check"
+Issues = "https://github.com/bde-labs/ics-rule-check/issues"
+
+[tool.setuptools.packages.find]
+include = ["ics_rule_check*"]
